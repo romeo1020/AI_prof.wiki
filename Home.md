@@ -6,7 +6,7 @@ Again AI_prof makes software development a lot more interesting than you can ima
 
 Also AI_prof has a vast knowledge in R language for statistical programming
 
-The list of tools used AI_prof is endless...
+The list of tools used by AI_prof is endless...
 
 Stay glued to this repository and you never leave here the same way you came
 
